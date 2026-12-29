@@ -269,12 +269,13 @@ a {
 
 .footer__logo {
   display: inline-block;
-  padding: 11px 18px;
+  width: 150px;
+  height: 58px;
+  padding: 4px 8px;
   border-radius: 8px;
   background: #fff;
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 1px;
+  object-fit: cover;
+  object-position: 50% 52%;
 }
 
 .footer__brand p,

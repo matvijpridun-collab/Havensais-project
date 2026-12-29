@@ -280,13 +280,13 @@ a {
 
 .footer__logo {
   display: inline-block;
-  width: 180px;
-  height: 70px;
+  width: 170px;
+  height: 152px;
   padding: 0;
   border-radius: 0;
   background: transparent;
   object-fit: contain;
-  object-position: left center;
+  object-position: left top;
   transition: transform 180ms ease;
 }
 
@@ -345,8 +345,8 @@ a {
   }
 
   .footer__logo {
-    width: 180px;
-    height: 70px;
+    width: 170px;
+    height: 152px;
   }
 }
 
@@ -393,8 +393,8 @@ a {
   }
 
   .footer__logo {
-    width: 180px;
-    height: 70px;
+    width: 170px;
+    height: 152px;
   }
 }
 
@@ -448,8 +448,8 @@ a {
   }
 
   .footer__logo {
-    width: 160px;
-    height: 62px;
+    width: 150px;
+    height: 134px;
   }
 
   .footer__copyright {
